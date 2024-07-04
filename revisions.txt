@@ -1,0 +1,5 @@
+15:57 04.07.2024	Revision 1.0.3
+Naprawa niepoprawnego odczytu PCF8574.
+Dyskusja na https://www.letscontrolit.com/forum/viewtopic.php?p=69951#p69951
+Zmiana numeracji elementów
+Zmiana rozmiaru płytki w pionie -1mm
