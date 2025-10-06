@@ -1,6 +1,8 @@
 # For PCBs designed using KiCad: https://www.kicad.org/
 # Format documentation: https://kicad.org/help/file-formats/
 
+*.kicad_pcb
+
 # Temporary files
 *.000
 *.bak
@@ -11,14 +13,13 @@
 *.kicad_prl
 *.sch-bak
 *~
+~*
 _autosave-*
 *.tmp
 *-save.pro
-*-save.kicad_pcb
 fp-info-cache
 
-# Netlist files (exported from Eeschema)
-*.net
+# Netlist files (exported from Eeschema)*.net
 
 # Autorouter files (exported from Pcbnew)
 *.dsn
@@ -27,3 +28,14 @@ fp-info-cache
 # Exported BOM files
 *.xml
 *.csv
+
+*auto_saved_files*
+Elementy/
+FOTO/
+JLCPCB/
+board2pdf.config.ini
+fabrication-toolkit-options.json
+fp-lib-table
+production/
+lib/
+.gitignore
